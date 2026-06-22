@@ -1,0 +1,51 @@
+# ── Core ──────────────────────────────────────────────────────────────────────
+requests
+httpx
+python-dotenv
+pydantic
+termcolor
+ratelimit
+rich
+tenacity
+nest-asyncio
+markdownify
+pyperclip
+
+# ── Browser automation ────────────────────────────────────────────────────────
+playwright>=1.55.0
+
+# ── LLM / AI ─────────────────────────────────────────────────────────────────
+langgraph>=0.6.7
+
+# ── Vector store ─────────────────────────────────────────────────────────────
+chromadb
+
+# ── NLU / ML ─────────────────────────────────────────────────────────────────
+transformers
+sentencepiece
+scikit-learn
+pandas
+joblib
+langdetect
+
+# ── PyTorch (CPU) — change to GPU wheel if you have an NVIDIA GPU ─────────────
+# CPU wheel (works on all Windows machines):
+torch --index-url https://download.pytorch.org/whl/cpu
+# For NVIDIA GPU support instead, comment the line above and uncomment below:
+# torch --index-url https://download.pytorch.org/whl/cu121
+
+# ── Reinforcement Learning ────────────────────────────────────────────────────
+stable-baselines3[extra]
+gym==0.26.2
+tensorboard
+
+# ── Voice / Speech ────────────────────────────────────────────────────────────
+openai-whisper
+sounddevice
+soundfile
+# PyAudio on Windows requires a special install — see WINDOWS_SETUP.md
+# Run:  pip install pipwin && pipwin install pyaudio
+# Do NOT add pyaudio here directly; it will fail on Windows.
+
+# ── UV (package manager CLI) ──────────────────────────────────────────────────
+uv
